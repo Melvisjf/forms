@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sun Rise Hotel Reservation</title>
+  <style>
+    /* Task 3 invalid-state styling */
+    .invalid {
+      background-color: red;
+      border: 4px solid blue;
+    }
+    .error-message {
+      color: red;
+      font-size: 0.9em;
+      margin-left: 0.5em;
+    }
+    label {
+      display: block;
+      margin-top: 1em;
+    }
+  </style>
+</head>
+<body>
+  <h1>Sun Rise Hotel Reservation Form</h1>
+  <form id="reservationForm" novalidate>
+    <label for="guestName">
+      Guest Name:
+      <input type="text" id="guestName" name="guestName" required>
+    </label>
+    <span class="error-message" id="guestNameError"></span>
+
+    <label for="phoneNo">
+      Phone Number:
+      <input type="tel" id="phoneNo" name="phoneNo" required placeholder="123 456 7890">
+    </label>
+    <span class="error-message" id="phoneNoError"></span>
+
+    <label for="email">
+      Email:
+      <input type="email" id="email" name="email" required>
+    </label>
+    <span class="error-message" id="emailError"></span>
+
+    <label for="arrivalDate">
+      Arrival Date:
+      <input type="date" id="arrivalDate" name="arrivalDate" required>
+    </label>
+    <span class="error-message" id="arrivalDateError"></span>
+
+    <label for="arrivalTime">
+      Arrival Time:
+      <input type="time" id="arrivalTime" name="arrivalTime" required>
+    </label>
+    <span class="error-message" id="arrivalTimeError"></span>
+
+    <label for="passport">
+      Upload ID/Passport:
+      <input type="file" id="passport" name="passport" accept=".jpg,.jpeg,.png,.pdf" required>
+    </label>
+    <span class="error-message" id="passportError"></span>
+
+    <label for="numDays">
+      Number of Days:
+      <input type="number" id="numDays" name="numDays" min="1" required>
+    </label>
+    <span class="error-message" id="numDaysError"></span>
+
+    <label for="comments">
+      Reservation Comments:
+      <textarea id="comments" name="comments" rows="4" cols="50" required></textarea>
+    </label>
+    <span class="error-message" id="commentsError"></span>
+
+    <button type="reset">Reset</button>
+    <button type="submit">Submit</button>
+  </form>
+
+  <!-- include the external JS -->
+  <script src="script.js"></script>
+</body>
+</html>
